@@ -1,0 +1,27 @@
+{
+  "source": "deck.json",
+  "export": "deck.pptx",
+  "mode": "builtin_theme",
+  "preview": null,
+  "preview_files": [],
+  "preview_status": "not_rendered",
+  "export_status": "unavailable",
+  "export_note": "PATH 中无 soffice/libreoffice（soffice:not_found,libreoffice:not_found）；无位图预览（如实记录）",
+  "fonts": {
+    "latin": "Calibri",
+    "ea": "等线"
+  },
+  "template": "内置 16:9 空白版式（主题继承）",
+  "slides_written": 9,
+  "bytes": 16206,
+  "native_export": {
+    "attempted": [
+      "soffice:not_found",
+      "libreoffice:not_found"
+    ],
+    "pdf": null,
+    "png_previews": [],
+    "budget_seconds": 60,
+    "per_tool_seconds": 15
+  }
+}
