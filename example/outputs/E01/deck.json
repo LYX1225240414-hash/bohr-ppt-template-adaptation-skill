@@ -1,0 +1,528 @@
+{
+  "case_id": "E01",
+  "title": "海藻糖预处理提高乳酸片球菌冻干存活率的实验研究",
+  "audience": "课题组组会（同方向研究生）",
+  "occasion": "组会进展汇报",
+  "goal": "在 8 分钟内讲清研究问题、方法、主要结果与局限，并准备机制类追问",
+  "duration_minutes": 8,
+  "slide_limit": 10,
+  "source_file": "materials/paper.md",
+  "slides": [
+    {
+      "id": "S01",
+      "role": "title",
+      "title": "海藻糖预处理提高乳酸片球菌冻干存活率的实验研究",
+      "claim": "",
+      "bullets": [],
+      "evidence": [],
+      "notes": "开场：本次汇报面向课题组组会（同方向研究生），目标是在 8 分钟内讲清研究问题、方法、主要结果与局限，并准备机制类追问。 先看「背景与问题｜乳酸片球菌作为发酵剂在冷冻干燥…」。",
+      "seconds": 0,
+      "strength": "",
+      "backup": false
+    },
+    {
+      "id": "S02",
+      "role": "background",
+      "title": "背景与问题｜乳酸片球菌作为发酵剂在冷冻干燥…",
+      "claim": "乳酸片球菌作为发酵剂在冷冻干燥过程中容易失活，是发酵工业中长期存在的问题。",
+      "bullets": [
+        "已有研究提示二糖类保护剂可能稳定细胞膜结构，但不同糖类的比较证据仍然有限。",
+        "因此，尚不清楚海藻糖是否优于传统使用的蔗糖。"
+      ],
+      "evidence": [
+        "E01",
+        "E02",
+        "E03"
+      ],
+      "notes": "本页要讲清：乳酸片球菌作为发酵剂在冷冻干燥过程中容易失活，是发酵工业中长期存在的问题。 依据见原文「materials/paper.md」第 7 行（## 1 引言）。可补充：已有研究提示二糖类保护剂可能稳定细胞膜结构，但不同糖类的比较证据仍然有限；因此，尚不清楚海藻糖是否优于传统使用的蔗糖。 过渡：下一页「数据与方法｜实验使用乳酸片球菌…」。",
+      "seconds": 50,
+      "strength": "限定（需注意证据边界）",
+      "backup": false
+    },
+    {
+      "id": "S03",
+      "role": "methods",
+      "title": "数据与方法｜实验使用乳酸片球菌 CICC…",
+      "claim": "实验使用乳酸片球菌 CICC 6245，在 MRS 培养基中于 37 ℃ 培养至对数后期。",
+      "bullets": [
+        "菌液分别加入终浓度为 100 g/L 的海藻糖或蔗糖",
+        "预处理后样品在 -50 ℃ 预冻 4 h"
+      ],
+      "evidence": [
+        "E04",
+        "E05",
+        "E06"
+      ],
+      "notes": "本页要讲清：实验使用乳酸片球菌 CICC 6245，在 MRS 培养基中于 37 ℃ 培养至对数后期。 依据见原文「materials/paper.md」第 10 行（## 2 材料与方法）。可补充：菌液分别加入终浓度为 100 g/L 的海藻糖或蔗糖；预处理后样品在 -50 ℃ 预冻 4 h。 过渡：下一页「结果 1｜海藻糖预处理 2 h…」。",
+      "seconds": 60,
+      "strength": "弱（以原文表述为限）",
+      "backup": false
+    },
+    {
+      "id": "S04",
+      "role": "results",
+      "title": "结果 1｜海藻糖预处理 2 h 组的冻干…",
+      "claim": "海藻糖预处理 2 h 组的冻干存活率为 78.6%，显著高于蔗糖对照组的 58.1%（p…",
+      "bullets": [
+        "预处理 2 h 的效果优于预处理 1 h",
+        "在 4 ℃ 储存 4 周后"
+      ],
+      "evidence": [
+        "E07",
+        "E08",
+        "E09"
+      ],
+      "notes": "本页要讲清：海藻糖预处理 2 h 组的冻干存活率为 78.6%，显著高于蔗糖对照组的 58.1%（p… 依据见原文「materials/paper.md」第 17 行（## 3 结果）。可补充：预处理 2 h 的效果优于预处理 1 h；在 4 ℃ 储存 4 周后。 过渡：下一页「结果 2｜预处理 2 h 的效…」。",
+      "seconds": 60,
+      "strength": "较强（有数值/统计依据）",
+      "backup": false
+    },
+    {
+      "id": "S05",
+      "role": "results",
+      "title": "结果 2｜预处理 2 h 的效果优于预处…",
+      "claim": "预处理 2 h 的效果优于预处理 1 h：海藻糖组存活率从 61.4% 提高到 78.6%。",
+      "bullets": [
+        "在 4 ℃ 储存 4 周后",
+        "细胞扫描电镜观察显示"
+      ],
+      "evidence": [
+        "E10",
+        "E11",
+        "E12"
+      ],
+      "notes": "本页要讲清：预处理 2 h 的效果优于预处理 1 h：海藻糖组存活率从 61.4% 提高到 78.6%。 依据见原文「materials/paper.md」第 18 行（## 3 结果）。可补充：在 4 ℃ 储存 4 周后；细胞扫描电镜观察显示。 过渡：下一页「结果 3｜细胞扫描电镜观察显示」。",
+      "seconds": 60,
+      "strength": "较强（有数值/统计依据）",
+      "backup": false
+    },
+    {
+      "id": "S06",
+      "role": "results",
+      "title": "结果 3｜细胞扫描电镜观察显示",
+      "claim": "细胞扫描电镜观察显示，海藻糖组菌体表面凹陷比例由 35.0% 降至 12.0%。",
+      "bullets": [
+        "在 4 ℃ 储存 4 周后"
+      ],
+      "evidence": [
+        "E13",
+        "E14"
+      ],
+      "notes": "本页要讲清：细胞扫描电镜观察显示，海藻糖组菌体表面凹陷比例由 35.0% 降至 12.0%。 依据见原文「materials/paper.md」第 20 行（## 3 结果）。可补充：在 4 ℃ 储存 4 周后。 过渡：下一页「结果 4｜在 4 ℃ 储存 4…」。",
+      "seconds": 60,
+      "strength": "较强（有数值/统计依据）",
+      "backup": false
+    },
+    {
+      "id": "S07",
+      "role": "results",
+      "title": "结果 4｜在 4 ℃ 储存 4 周后",
+      "claim": "在 4 ℃ 储存 4 周后，海藻糖组的存活率为 69.3%，蔗糖组为 47.5%。",
+      "bullets": [],
+      "evidence": [
+        "E15"
+      ],
+      "notes": "本页要讲清：在 4 ℃ 储存 4 周后，海藻糖组的存活率为 69.3%，蔗糖组为 47.5%。 依据见原文「materials/paper.md」第 19 行（## 3 结果）。 过渡：下一页「局限与边界｜我们推测海藻糖通过…」。",
+      "seconds": 60,
+      "strength": "弱（以原文表述为限）",
+      "backup": false
+    },
+    {
+      "id": "S08",
+      "role": "limitations",
+      "title": "局限与边界｜我们推测海藻糖通过维持膜完整性…",
+      "claim": "我们推测海藻糖通过维持膜完整性发挥保护作用，但本研究未测量膜流动性和膜电位，因此该机制只能…",
+      "bullets": [
+        "本研究仅使用一株乳酸片球菌"
+      ],
+      "evidence": [
+        "E16",
+        "E17"
+      ],
+      "notes": "本页要讲清：我们推测海藻糖通过维持膜完整性发挥保护作用，但本研究未测量膜流动性和膜电位，因此该机制只能… 依据见原文「materials/paper.md」第 24 行（## 4 讨论）。可补充：本研究仅使用一株乳酸片球菌。 过渡：下一页「结论与要点｜海藻糖预处理 2…」。",
+      "seconds": 50,
+      "strength": "限定（需注意证据边界）",
+      "backup": false
+    },
+    {
+      "id": "S09",
+      "role": "conclusion",
+      "title": "结论与要点｜海藻糖预处理 2 h 是提高乳…",
+      "claim": "海藻糖预处理 2 h 是提高乳酸片球菌冻干存活率的有效方法。",
+      "bullets": [
+        "后续研究应采用菌株文库和放大设备验证该方法的普适性。"
+      ],
+      "evidence": [
+        "E18",
+        "E19"
+      ],
+      "notes": "本页要讲清：海藻糖预处理 2 h 是提高乳酸片球菌冻干存活率的有效方法。 依据见原文「materials/paper.md」第 29 行（## 5 结论）。可补充：后续研究应采用菌株文库和放大设备验证该方法的普适性。 过渡：下一页「问答」。",
+      "seconds": 40,
+      "strength": "较强（有数值/统计依据）",
+      "backup": false
+    }
+  ],
+  "backup_slides": [
+    {
+      "id": "SB1",
+      "role": "backup",
+      "title": "备用页：关键数据与答问依据",
+      "claim": "以下事实原文可查，仅供答问引用。",
+      "bullets": [
+        "结果显示，海藻糖预处理 2 h 可使冻干存活率从 43.2% 提高到 78.6…",
+        "海藻糖预处理 2 h 组的冻干存活率为 78.6%，显著高于蔗糖对照组的 58…",
+        "预处理 2 h 的效果优于预处理 1 h：海藻糖组存活率从 61.4% 提高到…",
+        "细胞扫描电镜观察显示，海藻糖组菌体表面凹陷比例由 35.0% 降至 12.0%。"
+      ],
+      "evidence": [
+        "E20",
+        "E21",
+        "E22",
+        "E23"
+      ],
+      "notes": "",
+      "seconds": 0,
+      "strength": "",
+      "backup": true
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E01",
+      "slide": "S02",
+      "section": "background",
+      "section_heading": "## 1 引言",
+      "file": "materials/paper.md",
+      "line": 7,
+      "quote": "乳酸片球菌作为发酵剂在冷冻干燥过程中容易失活，是发酵工业中长期存在的问题。",
+      "kind": "source"
+    },
+    {
+      "id": "E02",
+      "slide": "S02",
+      "section": "background",
+      "section_heading": "## 1 引言",
+      "file": "materials/paper.md",
+      "line": 7,
+      "quote": "已有研究提示二糖类保护剂可能稳定细胞膜结构，但不同糖类的比较证据仍然有限。",
+      "kind": "source"
+    },
+    {
+      "id": "E03",
+      "slide": "S02",
+      "section": "background",
+      "section_heading": "## 1 引言",
+      "file": "materials/paper.md",
+      "line": 7,
+      "quote": "因此，尚不清楚海藻糖是否优于传统使用的蔗糖。",
+      "kind": "source"
+    },
+    {
+      "id": "E04",
+      "slide": "S03",
+      "section": "methods",
+      "section_heading": "## 2 材料与方法",
+      "file": "materials/paper.md",
+      "line": 10,
+      "quote": "实验使用乳酸片球菌 CICC 6245，在 MRS 培养基中于 37 ℃ 培养至对数后期。",
+      "kind": "source"
+    },
+    {
+      "id": "E05",
+      "slide": "S03",
+      "section": "methods",
+      "section_heading": "## 2 材料与方法",
+      "file": "materials/paper.md",
+      "line": 11,
+      "quote": "菌液分别加入终浓度为 100 g/L 的海藻糖或蔗糖，在 25 ℃ 下预处理 1 h 或 2 h。",
+      "kind": "source"
+    },
+    {
+      "id": "E06",
+      "slide": "S03",
+      "section": "methods",
+      "section_heading": "## 2 材料与方法",
+      "file": "materials/paper.md",
+      "line": 12,
+      "quote": "预处理后样品在 -50 ℃ 预冻 4 h，再于 0.1 mbar 真空度下冻干 24 h。",
+      "kind": "source"
+    },
+    {
+      "id": "E07",
+      "slide": "S04",
+      "section": "results",
+      "section_heading": "## 3 结果",
+      "file": "materials/paper.md",
+      "line": 17,
+      "quote": "海藻糖预处理 2 h 组的冻干存活率为 78.6%，显著高于蔗糖对照组的 58.1%（p < 0.05）。",
+      "kind": "source"
+    },
+    {
+      "id": "E08",
+      "slide": "S04",
+      "section": "results",
+      "section_heading": "## 3 结果",
+      "file": "materials/paper.md",
+      "line": 18,
+      "quote": "预处理 2 h 的效果优于预处理 1 h：海藻糖组存活率从 61.4% 提高到 78.6%。",
+      "kind": "source"
+    },
+    {
+      "id": "E09",
+      "slide": "S04",
+      "section": "results",
+      "section_heading": "## 3 结果",
+      "file": "materials/paper.md",
+      "line": 19,
+      "quote": "在 4 ℃ 储存 4 周后，海藻糖组的存活率为 69.3%，蔗糖组为 47.5%。",
+      "kind": "source"
+    },
+    {
+      "id": "E10",
+      "slide": "S05",
+      "section": "results",
+      "section_heading": "## 3 结果",
+      "file": "materials/paper.md",
+      "line": 18,
+      "quote": "预处理 2 h 的效果优于预处理 1 h：海藻糖组存活率从 61.4% 提高到 78.6%。",
+      "kind": "source"
+    },
+    {
+      "id": "E11",
+      "slide": "S05",
+      "section": "results",
+      "section_heading": "## 3 结果",
+      "file": "materials/paper.md",
+      "line": 19,
+      "quote": "在 4 ℃ 储存 4 周后，海藻糖组的存活率为 69.3%，蔗糖组为 47.5%。",
+      "kind": "source"
+    },
+    {
+      "id": "E12",
+      "slide": "S05",
+      "section": "results",
+      "section_heading": "## 3 结果",
+      "file": "materials/paper.md",
+      "line": 20,
+      "quote": "细胞扫描电镜观察显示，海藻糖组菌体表面凹陷比例由 35.0% 降至 12.0%。",
+      "kind": "source"
+    },
+    {
+      "id": "E13",
+      "slide": "S06",
+      "section": "results",
+      "section_heading": "## 3 结果",
+      "file": "materials/paper.md",
+      "line": 20,
+      "quote": "细胞扫描电镜观察显示，海藻糖组菌体表面凹陷比例由 35.0% 降至 12.0%。",
+      "kind": "source"
+    },
+    {
+      "id": "E14",
+      "slide": "S06",
+      "section": "results",
+      "section_heading": "## 3 结果",
+      "file": "materials/paper.md",
+      "line": 19,
+      "quote": "在 4 ℃ 储存 4 周后，海藻糖组的存活率为 69.3%，蔗糖组为 47.5%。",
+      "kind": "source"
+    },
+    {
+      "id": "E15",
+      "slide": "S07",
+      "section": "results",
+      "section_heading": "## 3 结果",
+      "file": "materials/paper.md",
+      "line": 19,
+      "quote": "在 4 ℃ 储存 4 周后，海藻糖组的存活率为 69.3%，蔗糖组为 47.5%。",
+      "kind": "source"
+    },
+    {
+      "id": "E16",
+      "slide": "S08",
+      "section": "discussion",
+      "section_heading": "## 4 讨论",
+      "file": "materials/paper.md",
+      "line": 24,
+      "quote": "我们推测海藻糖通过维持膜完整性发挥保护作用，但本研究未测量膜流动性和膜电位，因此该机制只能视为解释性假说。",
+      "kind": "source"
+    },
+    {
+      "id": "E17",
+      "slide": "S08",
+      "section": "discussion",
+      "section_heading": "## 4 讨论",
+      "file": "materials/paper.md",
+      "line": 25,
+      "quote": "本研究仅使用一株乳酸片球菌，且未在工业规模的冻干设备中验证，结论是否适用于其他菌株和放大生产仍需进一步研究。",
+      "kind": "source"
+    },
+    {
+      "id": "E18",
+      "slide": "S09",
+      "section": "conclusion",
+      "section_heading": "## 5 结论",
+      "file": "materials/paper.md",
+      "line": 29,
+      "quote": "海藻糖预处理 2 h 是提高乳酸片球菌冻干存活率的有效方法。",
+      "kind": "source"
+    },
+    {
+      "id": "E19",
+      "slide": "S09",
+      "section": "conclusion",
+      "section_heading": "## 5 结论",
+      "file": "materials/paper.md",
+      "line": 30,
+      "quote": "后续研究应采用菌株文库和放大设备验证该方法的普适性。",
+      "kind": "source"
+    },
+    {
+      "id": "E20",
+      "slide": "SB1",
+      "section": "preamble",
+      "section_heading": "",
+      "file": "materials/paper.md",
+      "line": 4,
+      "quote": "结果显示，海藻糖预处理 2 h 可使冻干存活率从 43.2% 提高到 78.6%。",
+      "kind": "source"
+    },
+    {
+      "id": "E21",
+      "slide": "SB1",
+      "section": "results",
+      "section_heading": "## 3 结果",
+      "file": "materials/paper.md",
+      "line": 17,
+      "quote": "海藻糖预处理 2 h 组的冻干存活率为 78.6%，显著高于蔗糖对照组的 58.1%（p < 0.05）。",
+      "kind": "source"
+    },
+    {
+      "id": "E22",
+      "slide": "SB1",
+      "section": "results",
+      "section_heading": "## 3 结果",
+      "file": "materials/paper.md",
+      "line": 18,
+      "quote": "预处理 2 h 的效果优于预处理 1 h：海藻糖组存活率从 61.4% 提高到 78.6%。",
+      "kind": "source"
+    },
+    {
+      "id": "E23",
+      "slide": "SB1",
+      "section": "results",
+      "section_heading": "## 3 结果",
+      "file": "materials/paper.md",
+      "line": 20,
+      "quote": "细胞扫描电镜观察显示，海藻糖组菌体表面凹陷比例由 35.0% 降至 12.0%。",
+      "kind": "source"
+    },
+    {
+      "id": "E24",
+      "slide": "QA",
+      "section": "discussion",
+      "section_heading": "## 4 讨论",
+      "file": "materials/paper.md",
+      "line": 24,
+      "quote": "我们推测海藻糖通过维持膜完整性发挥保护作用，但本研究未测量膜流动性和膜电位，因此该机制只能视为解释性假说。",
+      "kind": "qa"
+    },
+    {
+      "id": "E25",
+      "slide": "QA",
+      "section": "methods",
+      "section_heading": "## 2 材料与方法",
+      "file": "materials/paper.md",
+      "line": 10,
+      "quote": "实验使用乳酸片球菌 CICC 6245，在 MRS 培养基中于 37 ℃ 培养至对数后期。",
+      "kind": "qa"
+    },
+    {
+      "id": "E26",
+      "slide": "QA",
+      "section": "results",
+      "section_heading": "## 3 结果",
+      "file": "materials/paper.md",
+      "line": 17,
+      "quote": "海藻糖预处理 2 h 组的冻干存活率为 78.6%，显著高于蔗糖对照组的 58.1%（p < 0.05）。",
+      "kind": "qa"
+    },
+    {
+      "id": "E27",
+      "slide": "QA",
+      "section": "discussion",
+      "section_heading": "## 4 讨论",
+      "file": "materials/paper.md",
+      "line": 23,
+      "quote": "上述结果表明海藻糖能够减轻冻干过程中细胞表面的结构损伤。",
+      "kind": "qa"
+    },
+    {
+      "id": "E28",
+      "slide": "QA",
+      "section": "background",
+      "section_heading": "## 1 引言",
+      "file": "materials/paper.md",
+      "line": 7,
+      "quote": "乳酸片球菌作为发酵剂在冷冻干燥过程中容易失活，是发酵工业中长期存在的问题。",
+      "kind": "qa"
+    }
+  ],
+  "qa": [
+    {
+      "id": "Q01",
+      "question": "这项结论在什么范围内成立，有哪些边界？",
+      "answer_points": [
+        "按原文回答：我们推测海藻糖通过维持膜完整性发挥保护作用，但本研究未测量膜流动性和膜电位，因此该机制只能…"
+      ],
+      "evidence": [
+        "E24"
+      ],
+      "tag": "局限"
+    },
+    {
+      "id": "Q02",
+      "question": "样本、对照或方法设计是否足以支撑结论？",
+      "answer_points": [
+        "引用方法句：实验使用乳酸片球菌 CICC 6245，在 MRS 培养基中于 37 ℃ 培养至对数后期。"
+      ],
+      "evidence": [
+        "E25"
+      ],
+      "tag": "方法"
+    },
+    {
+      "id": "Q03",
+      "question": "关键数值或差异来自哪里，怎样核对？",
+      "answer_points": [
+        "回到原文核对：海藻糖预处理 2 h 组的冻干存活率为 78.6%，显著高于蔗糖对照组的 58.1%（p…"
+      ],
+      "evidence": [
+        "E26"
+      ],
+      "tag": "数据"
+    },
+    {
+      "id": "Q04",
+      "question": "如何解释观察到的差异或现象（机制上）？",
+      "answer_points": [
+        "按讨论原文口径：上述结果表明海藻糖能够减轻冻干过程中细胞表面的结构损伤。"
+      ],
+      "evidence": [
+        "E27"
+      ],
+      "tag": "机制"
+    },
+    {
+      "id": "Q05",
+      "question": "与已有工作相比，本研究的增量在哪里？",
+      "answer_points": [
+        "回到背景/问题句：乳酸片球菌作为发酵剂在冷冻干燥过程中容易失活，是发酵工业中长期存在的问题。"
+      ],
+      "evidence": [
+        "E28"
+      ],
+      "tag": "定位"
+    }
+  ]
+}
