@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif">
+<title>S01 slide 1 preview (template-inherited geometry)</title>
+<rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+<rect x="160.0" y="117.8" width="960.0" height="250.7" fill="none" stroke="#DCE1EA" stroke-width="1" stroke-dasharray="4 3" data-role="title" data-ph="ctrTitle"/>
+<text x="169.6" y="168.2" font-size="48.0" fill="#1F2A44" font-weight="600">海藻糖预处理提高乳酸片球菌冻干存活率的</text>
+<text x="169.6" y="226.8" font-size="48.0" fill="#1F2A44" font-weight="600">实验研究</text>
+<rect x="160.0" y="378.2" width="960.0" height="173.8" fill="none" stroke="#DCE1EA" stroke-width="1" stroke-dasharray="4 3" data-role="subtitle" data-ph="subTitle"/>
+<text x="169.6" y="408.3" font-size="26.7" fill="#404040">课题组组会（同方向研究生） · 组会进展汇报</text>
+<text x="169.6" y="448.3" font-size="26.7" fill="#404040">在 8 分钟内讲清研究问题、方法、主要结果与局限，并准备机制类追问（8 分钟</text>
+<text x="169.6" y="480.8" font-size="26.7" fill="#404040">· 正文 9 页）</text>
+<rect x="787.2" y="662.4" width="435.2" height="39.6" fill="none" stroke="#DCE1EA" stroke-width="1" stroke-dasharray="2 4" data-role="footer" data-ph="textbox"/>
+<text x="1222.4" y="673.8" font-size="12.0" fill="#7F7F7F" text-anchor="end">S01 · 第 1/9 页</text>
+</svg>
