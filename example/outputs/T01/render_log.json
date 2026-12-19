@@ -1,0 +1,75 @@
+{
+  "source": "deck.json",
+  "export": "deck.pptx",
+  "mode": "template_inheritance",
+  "preview": "previews/slide-01.svg",
+  "preview_files": [
+    "previews/slide-01.svg",
+    "previews/slide-02.svg",
+    "previews/slide-03.svg",
+    "previews/slide-04.svg",
+    "previews/slide-05.svg",
+    "previews/slide-06.svg",
+    "previews/slide-07.svg",
+    "previews/slide-08.svg",
+    "previews/slide-09.svg"
+  ],
+  "preview_status": "svg_rendered",
+  "export_status": "unavailable",
+  "export_note": "PATH 中无 soffice/libreoffice（soffice:not_found,libreoffice:not_found）；已提供确定性 SVG 预览",
+  "fonts": {
+    "latin": "Aptos Display",
+    "ea": "等线 Light"
+  },
+  "template": "corporate_template.pptx",
+  "layouts": {
+    "title": "ppt/slideLayouts/slideLayout1.xml",
+    "content": "ppt/slideLayouts/slideLayout2.xml",
+    "blank": "ppt/slideLayouts/slideLayout3.xml"
+  },
+  "ladder": {
+    "cover_title": [
+      3600,
+      2200
+    ],
+    "cover_sub": [
+      2000,
+      1400
+    ],
+    "title": [
+      2800,
+      1800
+    ],
+    "claim": [
+      2000,
+      1200
+    ],
+    "bullet": [
+      1500,
+      1100
+    ],
+    "footer": [
+      900,
+      700
+    ]
+  },
+  "inherited_sizes_pt": {
+    "title_pt": 44,
+    "body_pt": 28
+  },
+  "overflow_adjustments": [],
+  "template_layers": "slide ph -> slideLayout -> slideMaster -> theme1.xml",
+  "slides_written": 9,
+  "bytes": 19122,
+  "removed_sample_slides": 2,
+  "native_export": {
+    "attempted": [
+      "soffice:not_found",
+      "libreoffice:not_found"
+    ],
+    "pdf": null,
+    "png_previews": [],
+    "budget_seconds": 60,
+    "per_tool_seconds": 15
+  }
+}
