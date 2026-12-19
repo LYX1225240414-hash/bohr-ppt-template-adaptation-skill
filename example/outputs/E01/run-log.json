@@ -1,0 +1,67 @@
+{
+  "case_id": "E01",
+  "skill_version": "v1.1.0",
+  "status": "ok",
+  "steps": [
+    {
+      "step": "load_case",
+      "ok": true,
+      "case_file": "case.json"
+    },
+    {
+      "step": "collect_materials",
+      "files": 1,
+      "sources": 1
+    },
+    {
+      "step": "parse_main_text",
+      "source": "materials/paper.md",
+      "sentences": 21,
+      "sections": 6
+    },
+    {
+      "step": "plan_slides",
+      "slides": 9,
+      "backup_slides": 1
+    },
+    {
+      "step": "map_evidence",
+      "evidence": 28
+    },
+    {
+      "step": "prepare_qa",
+      "qa": 5
+    },
+    {
+      "step": "apply_template",
+      "mode": "builtin_theme",
+      "template": "内置 16:9 空白版式（主题继承）",
+      "layouts": null,
+      "removed_sample_slides": 0
+    },
+    {
+      "step": "render_previews",
+      "status": "not_rendered",
+      "files": 0,
+      "native_export": "unavailable"
+    },
+    {
+      "step": "write_outputs",
+      "files": [
+        "changes.md",
+        "deck.json",
+        "deck.pptx",
+        "evidence_map.json",
+        "evidence_map.md",
+        "qa_prep.md",
+        "render_log.json",
+        "slides.md",
+        "speaker_notes.md",
+        "summary.md",
+        "template_check.md",
+        "result.json"
+      ],
+      "pptx": true
+    }
+  ]
+}
