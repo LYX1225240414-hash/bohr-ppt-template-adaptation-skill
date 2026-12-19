@@ -1,0 +1,11 @@
+{
+  "case_id": "E01",
+  "task": "学术汇报内容组织：把论文组织成组会汇报页面并保留证据映射",
+  "audience": "课题组组会（同方向研究生）",
+  "occasion": "组会进展汇报",
+  "goal": "在 8 分钟内讲清研究问题、方法、主要结果与局限，并准备机制类追问",
+  "duration_minutes": 8,
+  "slide_limit": 10,
+  "language": "zh",
+  "materials_dir": "materials"
+}
