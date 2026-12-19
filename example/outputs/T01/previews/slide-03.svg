@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif">
+<title>S03 slide 3 preview (template-inherited geometry)</title>
+<rect x="0" y="0" width="1280" height="720" fill="#FFFFFF"/>
+<rect x="48.0" y="28.8" width="864.0" height="120.0" fill="none" stroke="#DCE1EA" stroke-width="1" stroke-dasharray="4 3" data-role="title" data-ph="title"/>
+<text x="57.6" y="69.1" font-size="37.3" fill="#1F2A44" font-weight="600">数据与方法｜实验使用乳酸片球菌 CICC…</text>
+<rect x="48.0" y="168.0" width="864.0" height="475.2" fill="none" stroke="#DCE1EA" stroke-width="1" stroke-dasharray="4 3" data-role="body" data-ph="body"/>
+<text x="57.6" y="198.1" font-size="26.7" fill="#C0504D" font-weight="600">实验使用乳酸片球菌 CICC 6245，在 MRS 培养基中于 37 ℃ 培养至对数</text>
+<text x="57.6" y="230.7" font-size="26.7" fill="#C0504D" font-weight="600">后期。</text>
+<text x="57.6" y="264.3" font-size="18.0" fill="#262626">•</text>
+<text x="77.6" y="264.3" font-size="20.0" fill="#262626">菌液分别加入终浓度为 100 g/L 的海藻糖或蔗糖</text>
+<text x="57.6" y="294.3" font-size="18.0" fill="#262626">•</text>
+<text x="77.6" y="294.3" font-size="20.0" fill="#262626">预处理后样品在 -50 ℃ 预冻 4 h</text>
+<rect x="787.2" y="662.4" width="435.2" height="39.6" fill="none" stroke="#DCE1EA" stroke-width="1" stroke-dasharray="2 4" data-role="footer" data-ph="textbox"/>
+<text x="1222.4" y="673.8" font-size="12.0" fill="#7F7F7F" text-anchor="end">S03 · 第 3/9 页 · 建议 60 秒</text>
+</svg>
